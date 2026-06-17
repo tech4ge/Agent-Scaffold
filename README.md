@@ -25,7 +25,7 @@ Or add `~/Documents/projects/agent-scaffold/bin` to your `$PATH` and just run `b
 ## After bootstrap
 
 1. Fill in `## Tech Stack` and `## Architecture` in `AGENTS.md`
-2. Run `/setup-agent-skills` to configure issue tracker + triage labels + domain docs
+2. In Pi, run `/setup-agent-skills` to configure issue tracker + triage labels + domain docs
 3. If using kanban-md: `kanban-md init --name "PROJECT_NAME"`
 
 ## Updating skills
