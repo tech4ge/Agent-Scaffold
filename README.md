@@ -47,6 +47,25 @@ git commit -am "chore: update kanban-md skills to v$(kanban-md --version)"
 
 Then re-run `bootstrap` in target projects.
 
+## Recommended Issue Tracking
+
+[kanban-md](https://github.com/antopolskiy/kanban-md) — Markdown-native kanban board in your repo.
+
+## Companion Pi Extensions
+
+These extensions are **required** by the scaffold:
+
+| Extension | Repo |
+|---|---|
+| Pi-Astrolabe | https://github.com/tech4ge/Pi-Astrolabe |
+| Pi-Simple-Subagents | https://github.com/tech4ge/Pi-Simple-Subagents |
+
+## Strongly Recommended Additions
+
+| Tool | Repo |
+|---|---|
+| rtk | https://github.com/rtk-ai/rtk |
+
 ## Skills included
 
 | Skill | Purpose |
