@@ -87,3 +87,8 @@ These extensions are **required** by the scaffold:
 | `triage` | Issue triage state machine |
 | `vercel-react-best-practices` | React/Next.js performance from Vercel |
 | `zoom-out` | Holistic codebase review |
+
+---
+
+Built and used in production by [Tech4ge](https://tech4ge.au) — managed agentic systems for Australian mid-market businesses. We run our own company on these tools.
+
